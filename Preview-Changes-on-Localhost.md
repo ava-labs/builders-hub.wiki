@@ -14,7 +14,9 @@ Once you have the command palette open then search for the word `markdown` and y
 
 ![Markdown: Open Preview](https://i.imgur.com/JcfhPv8.png)
 
-Here's an example of a markdown file before being previewed.
+4. Preview the document
+
+Here's an example of a markdown file before selecting `Markdown: Open Preview`.
 
 ![Markdown](https://i.imgur.com/OTLH6yB.png)
 
