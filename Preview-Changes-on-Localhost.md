@@ -8,6 +8,8 @@ VS Code has a built in [command palette](https://code.visualstudio.com/docs/gets
 
 ![VSCode Pallet](https://i.imgur.com/oouHezt.png)
 
+3. Search for `Markdown: Open Preview`
+
 Once you have the command palette open then search for the word `markdown` and you'll see the option for `Markdown: Open Preview`. Select that command, which is also available as `shift+command+V`, to preview the markdown document as markup (HTML/CSS)
 
 ![Markdown: Open Preview](https://i.imgur.com/JcfhPv8.png)
