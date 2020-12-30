@@ -6,7 +6,7 @@ Using [VSCode](https://code.visualstudio.com) you can preview markdown documents
 
 VS Code has a built in [command palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) which is accessible via `shift+command+P`
 
-![VSCode Pallet](https://i.imgur.com/oouHezt.png)
+![VSCode Pallet](https://i.imgur.com/Jdksax0.png)
 
 3. Search for `Markdown: Open Preview`
 
